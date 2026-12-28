@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign in | Giridhar Notes</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <main class="login-screen">
+        <section class="login-card" aria-labelledby="loginTitle">
+            <div class="login-brand" aria-hidden="true">✦</div>
+            <p class="login-eyebrow">GIRIDHAR NOTES</p>
+            <h1 id="loginTitle">Welcome back</h1>
+            <p class="login-subtitle">Sign in to pick up where you left off.</p>
+
+            <form class="login-form" id="loginForm">
+                <label for="loginEmail">Email address</label>
+                <input id="loginEmail" name="email" type="email" placeholder="you@example.com" autocomplete="email" required>
+
+                <label for="loginPassword">Password</label>
+                <input id="loginPassword" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required>
+
+                <button class="login-button" type="submit">Sign in <span aria-hidden="true">→</span></button>
+            </form>
+
+            <p class="login-disclaimer">Prototype sign-in only. Your account is not verified.</p>
+        </section>
+    </main>
+    <script>
+        document.getElementById("loginForm").addEventListener("submit", event => {
+            event.preventDefault();
+            window.location.href = "index.html";
+        });
+    </script>
+</body>
+</html>
