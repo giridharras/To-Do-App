@@ -264,6 +264,38 @@ body {
     font-size: 22px;
 }
 
+.app-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 18px 42px;
+    border-top: 1px solid var(--line);
+    background: linear-gradient(110deg, #faf9ff, #fff9f5);
+}
+
+.app-footer p {
+    margin: 0;
+    color: var(--muted);
+    font-size: 12px;
+}
+
+.footer-sparkle {
+    margin-right: 5px;
+    color: var(--accent);
+}
+
+.footer-note {
+    padding: 7px 11px;
+    border: 1px solid #e8e4fb;
+    border-radius: 999px;
+    color: var(--accent-dark);
+    background: #f3f1ff;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
 @media (max-width: 600px) {
     body { padding: 0; background: #fff; }
 
@@ -281,4 +313,5 @@ body {
     .toolbar { margin-inline: 20px; }
     .task-list { padding-inline: 20px; }
     .delete-button { opacity: 1; }
+    .app-footer { padding-inline: 20px; }
 }
